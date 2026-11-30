@@ -196,7 +196,7 @@ pyasn1==0.6.4
     # via
     #   -r requirements.in
     #   rsa
-pycparser==3.0
+pycparser==3.12
     # via
     #   -r requirements.in
     #   cffi
