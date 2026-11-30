@@ -235,7 +235,7 @@ pyyaml==6.0.3
     #   transformers
 rapidfuzz==3.14.6
     # via -r requirements.in
-redis==8.1.0
+redis==8.2.0
     # via -r requirements.in
 regex==2026.11.19
     # via
