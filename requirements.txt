@@ -228,7 +228,7 @@ python-socketio==5.16.4
     # via
     #   -r requirements.in
     #   flask-socketio
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements.in
     #   huggingface-hub
