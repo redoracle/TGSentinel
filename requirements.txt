@@ -167,7 +167,7 @@ ordered-set==4.1.0
     # via
     #   -r requirements.in
     #   flask-limiter
-packaging==26.3
+packaging==26.4
     # via
     #   -r requirements.in
     #   huggingface-hub
